@@ -1,0 +1,1 @@
+{"last_amount": "500", "last_from": "USD", "last_to": "YEN", "history": [{"query": "Convert 100 USD to EUR", "amount": "100", "from": "USD", "to": "EUR", "result": 85.895163}, {"query": "200 USD to YEN", "amount": "200", "from": "USD", "to": "YEN", "result": 1.265494818452125}]}
